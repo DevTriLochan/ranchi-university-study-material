@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ranchi-university.devtrilochan.in/sitemap.xml
